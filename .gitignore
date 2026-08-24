@@ -1,0 +1,27 @@
+# Local tooling / agent state
+.claude/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Node / frontend
+node_modules/
+frontend/.svelte-kit/
+frontend/build/
+frontend/.vite/
+
+# Data & build artifacts
+data/*.json
+*.db
+*.db-shm
+*.db-wal
+
+# Editors / OS
+.vscode/*
+.idea/
+.DS_Store
+Thumbs.db
